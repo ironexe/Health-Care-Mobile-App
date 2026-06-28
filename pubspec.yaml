@@ -1,0 +1,45 @@
+name: tkhrbi9a
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.0.0
+  path_provider: ^2.0.0
+  firebase_core: ^2.25.5
+  cloud_firestore: ^4.15.8
+  firebase_storage: ^11.6.7
+  firebase_messaging: ^14.7.17
+  firebase_auth: ^4.17.6
+  google_sign_in: ^6.2.1
+  firebase_database: ^10.4.8
+  http: ^1.2.0
+  image_picker: ^0.8.4+3
+  table_calendar: ^3.0.0
+  flutter_calendar_carousel: ^2.4.2
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    
+    - assets/appointment.jpg
+    - assets/pneumologie.jpg
+    - assets/cough.jpg
+    - assets/radiologie.jpg
+    - assets/fever.jpg
+    - assets/psychiatrie.jpg
+    - assets/alz.jpg
+
+  
